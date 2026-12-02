@@ -31,3 +31,4 @@ linter:
 analyzer:
   exclude:
     - 'lib/playsuipi_core.dart'
+    - build/**

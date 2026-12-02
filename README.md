@@ -2,9 +2,9 @@
 
 Flutter plugin for embedding the native Play Suipi Core library.
 
-|             | Android | iOS   | Linux | macOS  | Windows     |
-|-------------|---------|-------|-------|--------|-------------|
-| **Support** | SDK 21+ | 12.0+ | Any   | 10.14+ | Windows 10+ |
+|             | Android | iOS   | Linux | macOS | Windows     |
+|-------------|---------|-------|-------|-------|-------------|
+| **Support** | SDK 21+ | 15.0+ | Any   | 12.0+ | Windows 10+ |
 
 ## Example
 

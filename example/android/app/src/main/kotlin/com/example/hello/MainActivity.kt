@@ -1,4 +1,4 @@
-package com.example.flutter_playsuipi_example
+package com.playsuipi.flutter_playsuipi_example
 
 import io.flutter.embedding.android.FlutterActivity
 
