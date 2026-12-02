@@ -1,7 +1,18 @@
+## 1.3.0
+
+* Upgrade build system to utilize Flutter hooks.
+    - Delete platform specific code for: `ios`, `macos`, `android`, `windows`,
+      and `linux`.
+    - Add new `hook/build.dart` build script, using `native_toolchain_rust`.
+    - Refresh `example` app, to reflect latest Flutter templates.
+* Bump core library to 1.2.1:
+    - Add golang example implementation.
+    - Add `rust-toolchain.toml` configuration.
+
 ## 1.2.0
 
 * Bump core library to 1.2.0:
-   - Add point cards are not dealt to the floor rule.
+    - Add point cards are not dealt to the floor rule.
 
 ## 1.1.0
 
